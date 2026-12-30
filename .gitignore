@@ -2,4 +2,5 @@ myshell_dbg
 myshell_asan
 shell
 a.out
-*.o
+*.omyshell
+myshell_asan
