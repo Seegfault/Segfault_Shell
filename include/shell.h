@@ -8,6 +8,17 @@
 #include <string.h>
 
 
+// this struct will hold the stat of out sehll 
+typedef struct {
+
+	int last_status;
+	int running;
+}Shell_state;
+
+
+
+
+
 
 
 

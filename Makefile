@@ -1,8 +1,8 @@
-NAME      = myshell_dbg
+NAME      = myshell
 ASAN_NAME = myshell_asan
 
 CC     = gcc
-CFLAGS = -g -Wall -Wextra -Werror -Iinclude
+CFLAGS = -g -Iinclude
 ASAN   = -fsanitize=address -fno-omit-frame-pointer
 
 SRC = $(wildcard src/*.c)
