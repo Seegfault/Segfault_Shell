@@ -14,9 +14,6 @@ void free_argv(char **argv) {
 
 }
 
-
-
-
 // this function will count how many words in the line 
 size_t count_words(const char *line) {
     size_t count = 0;

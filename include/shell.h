@@ -6,6 +6,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
+#include <stddef.h>
+#include <errno.h>
+
 
 
 // this struct will hold the stat of out sehll 
@@ -18,7 +22,7 @@ typedef struct {
 
 
 
-
+int run_builtin(Shell_state *sh , char **argv);
 
 
 
